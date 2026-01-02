@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marisehat - Website Kesehatan Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header dan Navigasi -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <h1>Marisehat</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#edukasi"><i class="fas fa-book"></i> Edukasi</a></li>
+                    <li><a href="#cek-kebiasaan"><i class="fas fa-check-circle"></i> Cek Kebiasaan</a></li>
+                    <li><a href="#game"><i class="fas fa-gamepad"></i> Game Sehat</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Halaman Utama (Home) -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h2>Selamat Datang di <span class="highlight">Marisehat</span></h2>
+                <p class="subtitle">Website kesehatan yang bermanfaat, ringan, dan cocok untuk semua umur.</p>
+                <p class="description">Mari kita wujudkan hidup sehat dengan langkah-langkah sederhana. Kesehatan adalah investasi terbaik untuk masa depan kita. Mulailah dengan kebiasaan kecil yang berdampak besar untuk tubuh dan pikiran yang lebih sehat.</p>
+                <div class="cta-buttons">
+                    <a href="#edukasi" class="btn btn-primary">Pelajari Kesehatan</a>
+                    <a href="#cek-kebiasaan" class="btn btn-secondary">Cek Kebiasaanmu</a>
+                </div>
+            </div>
+            <div class="hero-image slide-in-right">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Gaya hidup sehat">
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Edukasi Kesehatan -->
+    <section id="edukasi" class="edukasi">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-book-medical"></i> Edukasi Kesehatan</h2>
+                <p>Pelajari cara sederhana untuk hidup lebih sehat</p>
+            </div>
+            <div class="articles">
+                <article class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Pola Hidup Sehat</h3>
+                    <p>Pola hidup sehat dimulai dengan makanan bergizi seimbang, menghindari junk food, dan makan teratur. Perbanyak konsumsi buah, sayur, dan protein rendah lemak. Jangan lupa sarapan pagi untuk energi sepanjang hari.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>Tidur yang Cukup</h3>
+                    <p>Orang dewasa membutuhkan 7-9 jam tidur per malam, sementara anak-anak dan remaja membutuhkan lebih. Tidur cukup meningkatkan konsentrasi, memperbaiki mood, dan memperkuat sistem imun tubuh.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3>Minum Air Putih</h3>
+                    <p>Minum 8 gelas air putih sehari membantu tubuh tetap terhidrasi, melancarkan pencernaan, menjaga kulit sehat, dan meningkatkan konsentrasi. Kurangi minuman manis dan berkafein berlebihan.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Olahraga Ringan</h3>
+                    <p>Olahraga 30 menit setiap hari seperti jalan kaki, bersepeda, atau peregangan dapat meningkatkan kesehatan jantung, mengurangi stres, dan menjaga berat badan ideal. Mulailah dengan intensitas ringan dan konsisten.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cek Kebiasaan Sehat (Interaktif) -->
+    <section id="cek-kebiasaan" class="cek-kebiasaan">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-clipboard-check"></i> Cek Kebiasaan Sehat Hari Ini</h2>
+                <p>Pantau kebiasaan sehat harianmu dan dapatkan motivasi!</p>
+            </div>
+            <div class="checklist-container">
+                <div class="checklist-item" data-habit="minum-air">
+                    <div class="checklist-header">
+                        <h3><i class="fas fa-tint"></i> Sudah minum air hari ini?</h3>
+                        <p>Target: 8 gelas sehari</p>
+                    </div>
+                    <div class="checklist-controls">
+                        <button class="btn-habit" data-action="decrease">-</button>
+                        <span class="counter" id="water-counter">0</span> gelas
+                        <button class="btn-habit" data-action="increase">+</button>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="water-progress"></div>
+                    </div>
+                </div>
+                
+                <div class="checklist-item" data-habit="olahraga">
+                    <div class="checklist-header">
+                        <h3><i class="fas fa-running"></i> Sudah olahraga?</h3>
+                        <p>Target: 30 menit sehari</p>
+                    </div>
+                    <div class="checklist-controls">
+                        <button class="btn-toggle" id="exercise-toggle">
+                            <span class="toggle-text">Belum</span>
+                            <div class="toggle-circle"></div>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="checklist-item" data-habit="tidur">
+                    <div class="checklist-header">
+                        <h3><i class="fas fa-bed"></i> Sudah tidur cukup?</h3>
+                        <p>Target: 7-9 jam semalam</p>
+                    </div>
+                    <div class="checklist-controls">
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="sleep" value="kurang">
+                                <span class="radio-label">Kurang</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="sleep" value="cukup">
+                                <span class="radio-label">Cukup</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="sleep" value="lebih">
+                                <span class="radio-label">Lebih</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="motivasi-box" id="motivation-box">
+                <h3><i class="fas fa-star"></i> Pesan Motivasi</h3>
+                <p id="motivation-text">Lakukan checklist di atas untuk melihat pesan motivasi!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Mini: Tic Tac Toe -->
+    <section id="game" class="game">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-gamepad"></i> Game Sehat: Tic Tac Toe</h2>
+                <p>Istirahat sejenak dengan permainan ringan untuk refreshing! dan ajak teman mu untuk bermain tictactoe</p>
+            </div>
+            <div class="game-container">
+                <div class="game-info">
+                    <div class="player-turn" id="player-turn">
+                        Giliran: <span class="player-x">X</span>
+                    </div>
+                    <div class="scoreboard">
+                        <div class="score">
+                            <span class="player-x">X</span>: <span id="score-x">0</span>
+                        </div>
+                        <div class="score">
+                            <span class="player-o">O</span>: <span id="score-o">0</span>
+                        </div>
+                        <div class="score">
+                            Seri: <span id="score-tie">0</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tic-tac-toe" id="tic-tac-toe">
+                    <!-- Sel game akan dibuat dengan JavaScript -->
+                </div>
+                
+                <div class="game-controls">
+                    <button class="btn btn-primary" id="reset-game">Reset Game</button>
+                    <button class="btn btn-secondary" id="reset-scores">Reset Skor</button>
+                </div>
+                
+                <div class="game-message" id="game-message">
+                    <!-- Pesan kemenangan/seri akan muncul di sini -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Marisehat</h3>
+                    <p>Website kesehatan untuk semua umur</p>
+                </div>
+                <div class="footer-message">
+                    <h4><i class="fas fa-quote-left"></i> Pesan Motivasi</h4>
+                    <p class="motivation">"Kesehatan bukan segalanya, tapi tanpa kesehatan segalanya menjadi tidak berarti. Mulailah hari dengan senyuman dan langkah kecil menuju hidup lebih sehat!"</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Navigasi Cepat</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#edukasi">Edukasi Kesehatan</a></li>
+                        <li><a href="#cek-kebiasaan">Cek Kebiasaan</a></li>
+                        <li><a href="#game">Game Sehat</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2023</span> Marisehat. Dibuat dengan <i class="fas fa-heart"></i> untuk hidup lebih sehat.</p>
+                <p class="disclaimer">Website ini hanya untuk edukasi kesehatan umum.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Kembali ke atas -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html> 
